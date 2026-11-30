@@ -1,10 +1,9 @@
 cff-version: 1.2.0
 message: "Cite the tagged release to identify the exact proof and verifier."
-title: "A smallest counterexample for Newman 2-cyclotomic polynomials"
+title: "Radix digit growth: an exact smoothness criterion and a smallest Newman 2-cyclotomic counterexample"
 authors:
   - name: "Crazykimwipe"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-11-30
-doi: "10.5281/zenodo.24687390"
-url: "https://doi.org/10.5281/zenodo.24687390"
+url: "https://github.com/Crazykimwipe/radix-digit-growth/releases/tag/v1.1.0"
 repository-code: "https://github.com/Crazykimwipe/radix-digit-growth"

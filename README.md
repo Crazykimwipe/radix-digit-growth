@@ -1,8 +1,20 @@
-# A smallest counterexample for Newman 2-cyclotomic polynomials
+# Radix digit growth
 
-[日本語](README.ja.md) · [Proof and minimality](proof.md) · [Prior work](sources.md)
+[日本語](README.ja.md) · [General criterion](general-radix/criterion.md) · [Binary counterexample](proof.md) · [Prior work](sources.md)
 
-Cite the archived proof and verification code using the [version 1.0.0 DOI](https://doi.org/10.5281/zenodo.24687390).
+For an integer radix $\ell\ge2$ and any finite digit set $D\subseteq\mathbb Z_{\ge0}$ containing zero and a positive digit, let $b(n)$ count all representations of $n$ using $D$. The general theorem decides whether $b(n)\sim cn^\alpha$ for some $c>0$. The binary example determines the smallest counterexample to a proposed characterization of regular growth. [Binary result archived in version 1.0.0](https://doi.org/10.5281/zenodo.24687390)
+
+## A finite criterion for every radix
+
+Put $p(z)=\sum_{d\in D}z^d$. The coefficients grow smoothly precisely when there is a polynomial $Q$ with $Q(0)=1$ such that
+
+$$Q(z^\ell)=p(z)Q(z),$$
+
+and the multiplicity of the root 1 exceeds that of every other root of $Q$. Such a $Q$ is unique and has degree $\max(D)/(\ell-1)$. If $Q=(1-z)^sR$ with $R(1)\ne0$, then $|D|=\ell^s$ and $b(n)\sim n^{s-1}/((s-1)!\,R(1))$. This gives a finite polynomial test for the smoothness part of the question in §3 of Coons. The proof derives rationality directly from the asymptotic of the coefficients. [Full proof and algorithm](general-radix/criterion.md) · [Coons's question](https://arxiv.org/html/2611.08109v1#S3)
+
+For example, run `node general-radix/decide.mjs 3 0,2,4`. The output explains why this ternary dictionary has oscillating support even though the polynomial identity holds. To reproduce the test suite run `node general-radix/decide.mjs --test`.
+
+## A smallest binary counterexample
 
 Protasov and Wang asked whether every polynomial with coefficients in $\{0,1\}$ whose roots all have even order is a product of binomials $1+x^a$. The answer is **no**. There is exactly one counterexample of the smallest possible degree, 13. Its eight terms also attain the smallest possible number of terms. [Problem 1, §6, p. 1793](https://www.mathnet.ru/links/d119f97efb99cb274d09c0f7e0a07db7/sm9045_eng.pdf)
 

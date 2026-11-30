@@ -1,8 +1,8 @@
 {
-  "title": "A smallest counterexample for Newman 2-cyclotomic polynomials",
-  "description": "An explicit degree-13 counterexample to Protasov and Wang's binomial product question. Includes the binary dictionary with growth n²/48, the proof for every height, and an exhaustive integer-arithmetic verifier of degree minimality.",
+  "title": "Radix digit growth: an exact smoothness criterion and a smallest Newman 2-cyclotomic counterexample",
+  "description": "A necessary and sufficient finite polynomial test for smooth coefficient growth of arbitrary finite nonnegative digit dictionaries in every integer radix, with an analytic proof and exact classifier. Also includes the unique minimum-degree counterexample to the Protasov–Wang binomial-product question, all-height families, a Lean witness and exhaustive degree verification.",
   "creators": [{"name": "Crazykimwipe"}],
-  "version": "1.0.0",
+  "version": "1.1.0",
   "upload_type": "software",
   "access_right": "open",
   "license": "other-closed"
