@@ -2,6 +2,8 @@
 
 [日本語](README.ja.md) · [General criterion](general-radix/criterion.md) · [Binary counterexample](proof.md) · [Prior work](sources.md)
 
+The [version 1.1.0 archive](https://doi.org/10.5281/zenodo.24687597) contains both proofs and all verification code.
+
 For an integer radix $\ell\ge2$ and any finite digit set $D\subseteq\mathbb Z_{\ge0}$ containing zero and a positive digit, let $b(n)$ count all representations of $n$ using $D$. The general theorem decides whether $b(n)\sim cn^\alpha$ for some $c>0$. The binary example determines the smallest counterexample to a proposed characterization of regular growth. [Binary result archived in version 1.0.0](https://doi.org/10.5281/zenodo.24687390)
 
 ## A finite criterion for every radix
