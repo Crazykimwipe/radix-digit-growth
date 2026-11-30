@@ -2,6 +2,8 @@
 
 [日本語](README.ja.md) · [Proof and minimality](proof.md) · [Prior work](sources.md)
 
+Cite the archived proof and verification code using the [version 1.0.0 DOI](https://doi.org/10.5281/zenodo.24687390).
+
 Protasov and Wang asked whether every polynomial with coefficients in $\{0,1\}$ whose roots all have even order is a product of binomials $1+x^a$. The answer is **no**. There is exactly one counterexample of the smallest possible degree, 13. Its eight terms also attain the smallest possible number of terms. [Problem 1, §6, p. 1793](https://www.mathnet.ru/links/d119f97efb99cb274d09c0f7e0a07db7/sm9045_eng.pdf)
 
 $$

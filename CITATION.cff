@@ -4,4 +4,7 @@ title: "A smallest counterexample for Newman 2-cyclotomic polynomials"
 authors:
   - name: "Crazykimwipe"
 version: "1.0.0"
+date-released: 2026-11-30
+doi: "10.5281/zenodo.24687390"
+url: "https://doi.org/10.5281/zenodo.24687390"
 repository-code: "https://github.com/Crazykimwipe/radix-digit-growth"

@@ -2,6 +2,8 @@
 
 [English](README.md) · [証明と最小性](proof.md) · [先行研究](sources.md)
 
+証明と検証コードの引用には [バージョン 1.0.0 の DOI](https://doi.org/10.5281/zenodo.24687390) をお使いください。
+
 Protasov と Wang は、係数が 0 または 1 で、すべての根が偶数位数の 1 の冪根である多項式が、必ず $1+x^a$ の積に分解できるかを問いました。**答えは「できない」です。最小次数は 13 で、この次数の反例は一つだけです。** [2018 年論文の第 6 節 Problem 1、1793 頁](https://www.mathnet.ru/links/d119f97efb99cb274d09c0f7e0a07db7/sm9045_eng.pdf)
 
 $$P(x)=1+x+x^2+x^6+x^7+x^{11}+x^{12}+x^{13}
