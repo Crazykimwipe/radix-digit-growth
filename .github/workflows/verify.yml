@@ -12,6 +12,7 @@ jobs:
           node-version: 22
       - run: node verify.mjs
       - run: node general-radix/decide.mjs --test
+      - run: node general-radix/audit.mjs
   kernel:
     runs-on: ubuntu-24.04
     steps:

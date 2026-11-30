@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import {pathToFileURL} from "node:url";
 
 // Ascending coefficients; [] represents the zero polynomial.
 function trim(p) {
@@ -35,7 +36,7 @@ function gcdPolynomial(a, b) {
   return a;
 }
 
-function decide(radix, digits) {
+export function decide(radix, digits) {
   if (!Number.isSafeInteger(radix) || radix < 2) throw Error("The radix must be an integer of at least 2.");
   if (digits.length < 2 || !digits.includes(0) || new Set(digits).size !== digits.length ||
       !digits.every(d => Number.isSafeInteger(d) && d >= 0)) {
@@ -109,10 +110,12 @@ function test() {
   console.log("All finite-criterion examples passed.");
 }
 
-if (process.argv.length === 3 && process.argv[2] === "--test") test();
-else if (process.argv.length === 4 && /^\d+(,\d+)+$/.test(process.argv[3])) {
-  console.log(JSON.stringify(decide(Number(process.argv[2]), process.argv[3].split(",").map(Number)), null, 2));
-} else {
-  console.error("Usage: node decide.mjs RADIX 0,1,2,...  or  node decide.mjs --test");
-  process.exitCode = 2;
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  if (process.argv.length === 3 && process.argv[2] === "--test") test();
+  else if (process.argv.length === 4 && /^\d+(,\d+)+$/.test(process.argv[3])) {
+    console.log(JSON.stringify(decide(Number(process.argv[2]), process.argv[3].split(",").map(Number)), null, 2));
+  } else {
+    console.error("Usage: node decide.mjs RADIX 0,1,2,...  or  node decide.mjs --test");
+    process.exitCode = 2;
+  }
 }

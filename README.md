@@ -14,6 +14,8 @@ and the multiplicity of the root 1 exceeds that of every other root of $Q$. Such
 
 For example, run `node general-radix/decide.mjs 3 0,2,4`. The output explains why this ternary dictionary has oscillating support even though the polynomial identity holds. To reproduce the test suite run `node general-radix/decide.mjs --test`.
 
+An independent exhaustive computation constructs every possible denominator from cyclotomic factors and works backwards to a dictionary. The two algorithms agree on all 20,475 radix–dictionary pairs with radices 2 through 6 and maximum digit at most 12, including the exponent and leading constant in every smooth case. Run `node general-radix/audit.mjs` to reproduce the comparison.
+
 ## A smallest binary counterexample
 
 Protasov and Wang asked whether every polynomial with coefficients in $\{0,1\}$ whose roots all have even order is a product of binomials $1+x^a$. The answer is **no**. There is exactly one counterexample of the smallest possible degree, 13. Its eight terms also attain the smallest possible number of terms. [Problem 1, §6, p. 1793](https://www.mathnet.ru/links/d119f97efb99cb274d09c0f7e0a07db7/sm9045_eng.pdf)
