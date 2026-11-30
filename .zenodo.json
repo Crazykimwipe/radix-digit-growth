@@ -1,0 +1,9 @@
+{
+  "title": "A smallest counterexample for Newman 2-cyclotomic polynomials",
+  "description": "An explicit degree-13 counterexample to Protasov and Wang's binomial product question. Includes the binary dictionary with growth n²/48, the proof for every height, and an exhaustive integer-arithmetic verifier of degree minimality.",
+  "creators": [{"name": "Crazykimwipe"}],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-closed"
+}

@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Cite the tagged release to identify the exact proof and verifier."
+title: "A smallest counterexample for Newman 2-cyclotomic polynomials"
+authors:
+  - name: "Crazykimwipe"
+version: "1.0.0"
+repository-code: "https://github.com/Crazykimwipe/radix-digit-growth"
